@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Portfolio Satria Parama | Web & Frontend Developer</title>
+
+  <!-- SEO BASIC -->
+  <meta name="description"
+        content="Official portfolio of Satria Parama, a Web & Frontend Developer focused on modern interfaces, smooth animations, and pleasant user experiences." />
+  <meta name="author" content="Satria Parama" />
+  <meta name="keywords"
+        content="Satria Parama, web portfolio, frontend developer, web developer, HTML, CSS, JavaScript, PHP, Laravel, MySQL" />
+
+  <!-- OPEN GRAPH (for better social sharing) -->
+  <meta property="og:title" content="Portfolio Satria Parama | Web & Frontend Developer" />
+  <meta property="og:description"
+        content="Explore the work and skills of Satria Parama in modern, responsive, and interactive web development." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://contoh-domain-portfolio.com" />
+  <!-- change URL above when you have your own domain -->
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- Background gradient anim -->
+  <div class="bg-orbit" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="logo" aria-label="Logo Satria Parama">SP<span>.</span></div>
+
+    <nav class="nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" type="button">
+        🌙
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation" type="button">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero section" aria-labelledby="hero-title">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Personal Portfolio</p>
+        <h1 id="hero-title">
+          Hi, I’m <span class="accent">Satria Parama</span>
+        </h1>
+        <p class="subtitle">
+          Web & Frontend Developer focused on clean interfaces, smooth micro-interactions,
+          and user experiences that feel modern and effortless.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn ghost">Contact Me</a>
+        </div>
+        <div class="hero-tags" aria-label="Main competencies">
+          <span>Landing Page</span>
+          <span>Responsive Web</span>
+          <span>Modern Frontend</span>
+          <span>Mobile Available</span>
+        </div>
+      </div>
+
+        <div class="hero-visual reveal delay-1">
+            <div class="hero-orbit-circle">
+                <div class="hero-photo-wrapper">
+                <img src="profile.jpg" alt="Portrait of Satria Parama" class="hero-photo">
+                </div>
+            </div>
+
+            <div class="hero-card glass hero-card-status">
+                <p class="label">Status</p>
+                <p class="value online">Available for freelance</p>
+            </div>
+
+            <div class="hero-card glass hero-card-role">
+                <p class="label">Role</p>
+                <p class="value">Web & Frontend Developer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="section-header reveal">
+        <h2 id="about-title">About Me</h2>
+        <p>
+          A web developer who combines clean design, focused work, and problem solving to build practical, modern websites.
+        </p>
+      </div>
+
+      <div class="about-grid about-layout">
+        <!-- TEXT SIDE -->
+        <div class="about-main reveal">
+          <p class="about-tagline">
+            “I don’t just build pages — I design experiences that feel clear, calm, and professional.”
+          </p>
+
+          <p>
+            I’m <strong>Satria Parama</strong>, a Web Developer and 5th semester student at
+            <strong>STMIK Amikom Surakarta</strong>. I focus on creating clean, responsive websites
+            with layouts that are easy to follow on both desktop and mobile.
+          </p>
+
+          <p>
+            I work as a <strong>light fullstack web developer</strong>: building basic web systems,
+            simple backends, and neat frontends that match what the client really needs — whether
+            that’s a modern look or a classic, formal interface.
+          </p>
+
+          <div class="about-pills">
+            <span>Problem solving</span>
+            <span>Fast learner</span>
+            <span>Focused & detail</span>
+            <span>Clean layout</span>
+          </div>
+        </div>
+
+        <!-- PROFILE CARD SIDE -->
+        <aside class="about-card glass reveal delay-1" aria-label="Profile summary">
+          <div class="about-card-header">
+            <div>
+              <h3>Satria Parama</h3>
+              <p>Web Developer · Student</p>
+            </div>
+            <span class="about-status">Available for freelance</span>
+          </div>
+
+          <div class="about-card-body">
+            <div class="about-info-row">
+              <span class="label">Current</span>
+              <span class="value">5th semester · University Of Amikom </span>
+            </div>
+            <div class="about-info-row">
+              <span class="label">Role</span>
+              <span class="value">Light fullstack / basic web systems</span>
+            </div>
+            <div class="about-info-row">
+              <span class="label">Focus</span>
+              <span class="value">Clean UI, responsive layout, problem solving</span>
+            </div>
+            <div class="about-info-row">
+              <span class="label">Style</span>
+              <span class="value">Modern or classic UI · based on client needs</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROCESS / HOW I WORK -->
+    <section id="process" class="section" aria-labelledby="process-title">
+      <div class="section-header reveal">
+        <h2 id="process-title">Process · How I Work</h2>
+        <p>
+          A clear, simple workflow so you know exactly what to expect when we work together.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-step glass reveal">
+          <div class="step-head">
+            <span class="step-number">01</span>
+            <h3>Understand & Listen</h3>
+          </div>
+          <p>
+            I start by understanding your goals, target audience, and what problem the website should solve.
+            Clear questions, simple language, no overcomplicated tech talk.
+          </p>
+          <ul class="step-points">
+            <li>Short discussion or chat</li>
+            <li>Define goals & priorities</li>
+            <li>Align expectations</li>
+          </ul>
+        </article>
+
+        <article class="process-step glass reveal delay-1">
+          <div class="step-head">
+            <span class="step-number">02</span>
+            <h3>Plan & Design</h3>
+          </div>
+          <p>
+            I create a simple layout and style that fits your brand —
+            modern or classic, depending on your needs. if you have a design or references, I can work that too.
+          </p>
+          <ul class="step-points">
+            <li>Basic wireframe or layout</li>
+            <li>Choose style & color direction</li>
+            <li>Feedback before development</li>
+          </ul>
+        </article>
+
+        <article class="process-step glass reveal delay-2">
+          <div class="step-head">
+            <span class="step-number">03</span>
+            <h3>Build & Test</h3>
+          </div>
+          <p>
+            I develop the website with clean, structured code, then test it on desktop and mobile to make sure
+            everything feels smooth and works as expected.
+          </p>
+          <ul class="step-points">
+            <li>Frontend & basic backend</li>
+            <li>Responsive behavior</li>
+            <li>Fix issues before handover</li>
+          </ul>
+        </article>
+
+        <article class="process-step glass reveal delay-2">
+          <div class="step-head">
+            <span class="step-number">04</span>
+            <h3>Refine & Support</h3>
+          </div>
+          <p>
+            After delivery, I’m open to reasonable adjustments, small improvements, and guidance on how to use
+            or update your website.
+          </p>
+          <ul class="step-points">
+            <li>Small revisions</li>
+            <li>Basic usage guidance</li>
+            <li>Room for future upgrades</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="section-header reveal">
+        <h2 id="skills-title">Skills & Tools</h2>
+        <p>Core technologies and tools I use to build modern web interfaces.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- FRONTEND -->
+        <article class="skill-card reveal">
+          <h3>Frontend Stack</h3>
+          <p class="skill-subtitle">
+            Technologies I use to build interactive and responsive user interfaces.
+          </p>
+          <div class="stack-logos">
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                alt="HTML5 logo" width="38" height="38" />
+              <span>HTML5</span>
+            </div>
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                alt="CSS3 logo" width="38" height="38" />
+              <span>CSS3</span>
+            </div>
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                alt="JavaScript logo" width="38" height="38" />
+              <span>JavaScript</span>
+            </div>
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+                alt="PHP logo" width="38" height="38" />
+              <span>PHP</span>
+            </div>
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"
+                alt="Laravel logo" width="38" height="38" />
+              <span>Laravel</span>
+            </div>
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                alt="Python logo" width="38" height="38" />
+              <span>Python</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- BACKEND -->
+        <article class="skill-card reveal delay-1">
+          <h3>Backend & Database</h3>
+          <p class="skill-subtitle">Technologies I use on the server side and for data storage.</p>
+
+          <div class="stack-logos">
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                alt="MySQL logo" width="38" height="38" />
+              <span>MySQL</span>
+            </div>
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"
+                alt="Laravel API logo" width="38" height="38" />
+              <span>Laravel API</span>
+            </div>
+          </div>
+
+          <div class="skill-chip-row">
+            <span class="chip">REST API</span>
+            <span class="chip">Authentication</span>
+            <span class="chip">CRUD operations</span>
+            <span class="chip">MVC pattern</span>
+            <span class="chip">Relational database</span>
+          </div>
+        </article>
+
+        <!-- TOOLS -->
+        <article class="skill-card reveal delay-2">
+          <h3>Development Tools</h3>
+          <p class="skill-subtitle">
+            Tools that support my workflow from design to deployment.
+          </p>
+
+          <div class="stack-logos">
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                alt="Visual Studio Code logo" width="38" height="38" />
+              <span>VS Code</span>
+            </div>
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+                alt="Git logo" width="38" height="38" />
+              <span>Git</span>
+            </div>
+            <div class="stack-item">
+              <img loading="lazy"
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+                alt="Figma logo" width="38" height="38" />
+              <span>Figma</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- SOFT SKILLS -->
+        <article class="skill-card reveal delay-2">
+          <h3>Soft Skills</h3>
+          <p class="skill-subtitle">
+            The way I work and communicate in every project.
+          </p>
+          <div class="skill-chip-row">
+            <span class="chip">Communication</span>
+            <span class="chip">Discipline</span>
+            <span class="chip">Problem solving</span>
+            <span class="chip">Hard working</span>
+            <span class="chip">Responsibility</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <!-- PROJECT: PEAKGRIP -->
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="section-header reveal">
+          <h2 id="projects-title">Selected Projects</h2>
+          <p>A few projects that represent my style of work and code quality.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 1: PEAKGRIP -->
+          <!-- PROJECT 1: PEAKGRIP -->
+            <article class="project-card glass reveal">
+              <div class="project-badge">E-Commerce</div>
+
+              <!-- Screenshot -->
+              <div class="project-image">
+                <img
+                  src="assets/projects/peakgrip.png"
+                  alt="PeakGrip Climbing Gear E-Commerce Website Screenshot"
+                  loading="lazy"
+                />
+              </div>
+
+              <h3>PeakGrip – Climbing Gear Store</h3>
+              <p>
+                A modern e-commerce website for climbing gear, featuring a
+                Himalayan-inspired hero section, clean product layout, and a fully
+                responsive design to showcase professional climbing equipment.
+              </p>
+
+              <ul class="project-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <a
+                href="https://satriaparama.github.io/E-Commerse-Climbing-Store/"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open live demo →
+              </a>
+            </article>
+
+
+          
+        <!-- PROJECT 2: IMPACTBRIDGE -->
+              <!-- PROJECT 2: IMPACTBRIDGE -->
+                <article class="project-card glass reveal">
+                  <div class="project-badge">NGO / Non-Profit</div>
+
+                  <!-- Screenshot -->
+                  <div class="project-image">
+                    <img
+                      src="assets/projects/impactbridge.png"
+                      alt="ImpactBridge NGO Donation Website Screenshot"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <h3>ImpactBridge – NGO Donation Platform</h3>
+                  <p>
+                    A social impact and fundraising website designed for NGOs, featuring a
+                    clean landing page, donation flow, campaign progress tracking, and a
+                    donation success confirmation page.
+                  </p>
+
+                  <ul class="project-tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+
+                  <a
+                    href="https://satriaparama.github.io/ImpactBridge-NGO-Website/"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open live demo →
+                  </a>
+                </article>
+
+
+
+                              <!-- PROJECT 3: ALTER COFFE -->
+                    <article class="project-card glass reveal delay-2">
+                      <div class="project-badge">Full Stack / Laravel</div>
+
+                      <!-- Screenshot -->
+                      <div class="project-image">
+                        <img
+                          src="assets/projects/alter-coffe.png"
+                          alt="Alter Coffe Coffee Shop Website Screenshot"
+                          loading="lazy"
+                        />
+                      </div>
+
+                      <h3>Alter Coffe – Coffee Shop Website</h3>
+                      <p>
+                        A full-stack coffee shop website built with Laravel, featuring a product
+                        menu, shopping cart, checkout flow, and session-based ordering.
+                        Deployed using Railway with a production-ready setup.
+                      </p>
+
+                      <ul class="project-tags">
+                        <li>Laravel</li>
+                        <li>PostgreSQL</li>
+                        <li>Tailwind CSS</li>
+                        <li>Railway</li>
+                      </ul>
+
+                      <a
+                        href="https://alter-coffe-production.up.railway.app"
+                        class="project-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Open live demo →
+                      </a>
+                    </article>
+                  </div>
+                </section>
+
+
+    <!-- SERVICES -->
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="section-header reveal">
+        <h2 id="services-title">Services · What I Offer</h2>
+        <p>
+          Clear, focused web packages designed for small businesses, personal brands, and simple online systems.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- SERVICE 1: LANDING PAGE -->
+        <article class="service-card glass reveal">
+          <div class="service-icon modern-service-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24">
+              <path fill="currentColor"
+                d="M4 4h16v2H4V4m0 4h16v12H4V8m2 
+                   2v8h12v-8H6Z" />
+            </svg>
+          </div>
+          <div class="service-label">Starter</div>
+          <h3>Landing Page</h3>
+          <p class="service-desc">
+            A single, focused page to present your product, event, or personal brand with a clean, modern layout.
+          </p>
+          <ul class="service-list">
+            <li>1 responsive main page</li>
+            <li>Modern or classic UI style</li>
+            <li>Smooth animations</li>
+            <li>Contact form or section</li>
+          </ul>
+          <p class="service-suited">
+            <span>Best for:</span> personal branding, product intro, simple campaigns.
+          </p>
+          <a href="#contact" class="btn ghost service-cta">Request this package</a>
+        </article>
+
+        <!-- SERVICE 2: COMPANY PROFILE -->
+        <article class="service-card glass reveal delay-1">
+          <div class="service-icon modern-service-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24">
+              <path fill="currentColor"
+                d="M3 13h2v-2H3v2m0-4h2V7H3v2m0 
+                   8h2v-2H3v2m4 0h14v-2H7v2m0-4h14v-2H7v2m0-6v2h14V7H7Z"/>
+            </svg>
+          </div>
+          <div class="service-label highlight">Most Picked</div>
+          <h3>Company Profile Website</h3>
+          <p class="service-desc">
+            A structured website that presents your business professionally.
+          </p>
+          <ul class="service-list">
+            <li>Multi-section or multi-page</li>
+            <li>About, gallery, services, contact</li>
+            <li>Fully responsive</li>
+            <li>Optional light admin system</li>
+          </ul>
+          <p class="service-suited">
+            <span>Best for:</span> businesses, agencies, studios, organizations.
+          </p>
+          <a href="#contact" class="btn primary service-cta">Request this package</a>
+        </article>
+
+        <!-- SERVICE 3: BASIC WEB APP -->
+        <article class="service-card glass reveal delay-2">
+          <div class="service-icon modern-service-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24">
+              <path fill="currentColor"
+                d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 
+                   2 0 0 1-2-2V6a2 2 0 0 1 2-2m0 2v12h16V6H4m2 
+                   3h12v2H6V9m0 4h8v2H6v-2Z"/>
+            </svg>
+          </div>
+          <div class="service-label">Custom</div>
+          <h3>Basic Web App</h3>
+          <p class="service-desc">
+            Simple web applications with light backend logic, such as small dashboards or CRUD systems.
+          </p>
+          <ul class="service-list">
+            <li>Login/register system</li>
+            <li>CRUD features</li>
+            <li>Laravel + MySQL</li>
+            <li>User-friendly interface</li>
+          </ul>
+          <p class="service-suited">
+            <span>Best for:</span> tools, data systems, small internal apps.
+          </p>
+          <a href="#contact" class="btn ghost service-cta">Discuss this idea</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="section-header reveal">
+        <h2 id="contact-title">Contact</h2>
+        <p>Get in touch with me through the platforms below:</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- INFO -->
+        <div class="contact-info reveal">
+
+          <p>
+            I am open to freelance work, collaborations, and new projects.
+            Feel free to contact me through any platform below.
+          </p>
+
+          <div class="contact-list">
+
+            <!-- EMAIL -->
+            <a class="contact-item glass"
+            href="mailto:satriaparama123@gmail.com?subject=Project%20Inquiry%20-%20Portfolio&amp;body=Hi%20Satria,%0A%0AI%20would%20like%20to%20discuss%20a%20project%20with%20you.%0AHere%20are%20the%20details:%0A%0A-%20Name:%0A-%20Project%20Type:%0A-%20Budget%20(optional):%0A-%20Description:%0A%0AThanks!"
+            >
+            <div class="icon modern-icon email">
+                <svg width="20" height="20" viewBox="0 0 24 24">
+                <path fill="currentColor"
+                    d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 
+                    2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 
+                    2-2m8 7l8-5H4l8 5m0 2L4 
+                    8v10h16V8l-8 5Z" />
+                </svg>
+            </div>
+            <div>
+                <span>Email</span>
+                <strong>satriaparama123@gmail.com</strong>
+            </div>
+            </a>
+
+
+            <!-- WHATSAPP -->
+            <a class="contact-item glass"
+               href="https://wa.me/6289649771933"
+               target="https://wa.me/6289649771933">
+              <div class="icon modern-icon whatsapp">
+                <svg width="20" height="20" viewBox="0 0 24 24">
+                  <path fill="currentColor"
+                    d="M12 2a10 10 0 0 0-8.7 
+                       14.9L2 22l5.3-1.4A10 10 0 1 
+                       0 12 2m5.2 13.2c-.2.6-1.2 
+                       1.1-1.6 1.2c-.4.1-.8.2-1.3-.1a13 
+                       13 0 0 1-2.2-1.1a11.4 11.4 0 0 
+                       1-3-3.1c-.1-.2-.5-.7-.5-1.3s.3-1 
+                       .5-1.2l.3-.4c.2-.3.4-.7.6-.8c.2 
+                       0 .4-.1.6-.1c.2 0 .5 0 
+                       .7.6c.3.7.6 1.1.6 1.2s.1.3 
+                       0 .5c-.1.3-.6.8-.8 1c-.2.2 
+                       -.2.4 0 .7c.3.6 1 1.3 
+                       1.7 1.7c.8.5 1.3.7 1.6.5c.4-.3 
+                       .9-1 .9-1.3c0-.3.2-.4.4-.3l1.1.5c.2 
+                       .1.4.2.4.4c0 .2.1.8-.1 
+                       1.4Z" />
+                </svg>
+              </div>
+              <div>
+                <span>WhatsApp</span>
+                <strong>+62 89649771933</strong>
+              </div>
+            </a>
+
+            <!-- INSTAGRAM -->
+            <a class="contact-item glass" href="https://instagram.com/satriaridha07" target="https://instagram.com/satriaridha07">
+              <div class="icon modern-icon instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24">
+                  <path fill="currentColor"
+                    d="M7 2C4.2 2 2 4.2 2 
+                       7v10c0 2.8 2.2 5 5 
+                       5h10c2.8 0 5-2.2 
+                       5-5V7c0-2.8-2.2-5-5
+                       -5H7m10 2c1.7 0 
+                       3 1.3 3 3v10c0 1.7-1.3 
+                       3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10m-5 
+                       3.5A5.5 5.5 0 1 0 17.5 13 
+                       5.5 5.5 0 0 0 12 
+                       7.5m0 9A3.5 3.5 0 1 1 
+                       15.5 13 3.5 3.5 0 0 1 
+                       12 16.5m5-12.9a1.3 1.3 0 1 
+                       0 1.3 1.3c0-.7-.6-1.3-1.3-1.3Z" />
+                </svg>
+              </div>
+              <div>
+                <span>Instagram</span>
+                <strong>@satriaridha07</strong>
+              </div>
+            </a>
+
+            <!-- GITHUB -->
+            <a class="contact-item glass" href="https://github.com/SatriaParama" target="https://github.com/SatriaParama">
+              <div class="icon modern-icon github">
+                <svg width="20" height="20" viewBox="0 0 24 24">
+                  <path fill="currentColor"
+                    d="M12 .5A11.5 11.5 0 0 0 
+                       .5 12a11.5 11.5 0 0 0 
+                       7.9 11c.6.1.8-.3.8-.6v-2c-3.2.6-4
+                       -1.4-4-1.4c-.5-1.2-1.2-1.5-1.2-1.5
+                       c-1-.7.1-.7.1-.7c1.2.1 1.9 
+                       1.2 1.9 1.2c1 1.9 2.8 1.4 
+                       3.5 1.1c.1-.7.4-1.2.7-1.5c-2.6-.3
+                       -5.4-1.3-5.4-6a4.7 4.7 0 0 1 
+                       1.2-3.2c-.1-.3-.5-1.5.1-3.1c0 
+                       0 1-.3 3.3 1.2a11.4 11.4 0 0 1 
+                       6 0c2.3-1.6 3.3-1.2 3.3-1.2c.6 
+                       1.6.2 2.8.1 3.1a4.7 4.7 0 0 1 
+                       1.2 3.2c0 4.7-2.8 5.7-5.4 6c.6.5 
+                       1 1.4 1 2.8V22c0 .3.2.7.8.6A11.5 
+                       11.5 0 0 0 12 .5Z" />
+                </svg>
+              </div>
+              <div>
+                <span>GitHub</span>
+                <strong>github.com/SatriaParama</strong>
+              </div>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <form class="contact-form reveal delay-1" aria-label="Contact form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Full name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="email@example.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn primary full">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Satria Parama. Built with love & code.</p>
+  </footer>
+
+  <button id="scrollTopBtn" aria-label="Back to top">↑</button>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
